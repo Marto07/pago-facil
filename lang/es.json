@@ -1,0 +1,16 @@
+{
+    "Email": "Correo electrónico",
+    "Password": "Contraseña",
+    "Confirm Password": "Confirmar contraseña",
+    "Remember me": "Recordarme",
+    "Name": "Usuario",
+    "Forgot your password?": "¿Olvidaste tu contraseña?",
+    "Already registered?": "¿Ya estás registrado?",
+    "Register": "Registrarse",
+    "Log in": "Iniciar sesión",
+    "You're logged in!": "¡Has iniciado sesión!",
+    "Products": "Productos",
+    "Dashboard": "Tablero",
+    "Proceed to Checkout": "Proceder al pago",
+    "My Orders" : "Mis pedidos"
+}
